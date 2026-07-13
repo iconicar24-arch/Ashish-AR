@@ -1,0 +1,6 @@
+{
+  "name": "Invoice Generator and Editor",
+  "description": "A beautiful blue-and-white themed tool to generate, edit, and print professional invoices with automatically generated timestamps and customizable payment states.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
